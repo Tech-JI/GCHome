@@ -1,0 +1,8 @@
+:root {
+  --color-background: #ffffff;
+  --color-text: #172a46;
+  --color-muted: #52657d;
+  --color-focus: #2457a7;
+  --font-body: 'Avenir Next', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --page-padding: 1.5rem;
+}

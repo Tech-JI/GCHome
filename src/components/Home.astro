@@ -1,0 +1,26 @@
+---
+import { site } from '../config/site';
+---
+
+<main class="home">
+  <h1>{site.name}</h1>
+</main>
+
+<style>
+  .home {
+    display: grid;
+    min-block-size: 100vh;
+    min-block-size: 100svh;
+    padding: var(--page-padding);
+    place-items: center;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 7vw, 4rem);
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    line-height: 1.1;
+    text-align: center;
+  }
+</style>
