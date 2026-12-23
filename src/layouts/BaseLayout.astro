@@ -20,6 +20,14 @@ const text = translations[locale];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={text.description} />
     {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/gc.svg" />
+    <script is:inline>
+      let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      try {
+        theme = localStorage.getItem('gc.theme') || theme;
+      } catch {}
+      document.documentElement.dataset.theme = theme;
+    </script>
     <title>{title}</title>
   </head>
   <body>

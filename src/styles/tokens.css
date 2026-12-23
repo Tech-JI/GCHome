@@ -1,8 +1,39 @@
+@font-face {
+  font-family: Maple;
+  src: url(/fonts/maple.woff2) format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: Maple;
+  src: url(/fonts/maple-bold.woff2) format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
 :root {
-  --color-background: #ffffff;
-  --color-text: #172a46;
-  --color-muted: #52657d;
-  --color-focus: #2457a7;
-  --font-body: 'Avenir Next', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --page-padding: 1.5rem;
+  color-scheme: light;
+  --bg: #fff;
+  --paper: #f7fbff;
+  --text: #111f39;
+  --muted: #566781;
+  --ink: #105bed;
+  --accent: #125cef;
+  --soft: #edf5ff;
+  --edge: #dbe6f4;
+  --grid: #ccdef6;
+  --focus: #0055d6;
+  --shadow: 0 5px 18px #1d56ad0a, 0 1px 3px #13488a0a;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #101011;
+  --paper: #171617;
+  --text: #f6f5f4;
+  --muted: #b4b0af;
+  --ink: #ff762e;
+  --accent: #ff803f;
+  --soft: #2b1e19;
+  --edge: #343232;
+  --grid: #443129;
+  --focus: #ff935a;
+  --shadow: 0 4px 14px #0002;
 }
