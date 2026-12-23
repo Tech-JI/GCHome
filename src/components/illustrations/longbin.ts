@@ -82,20 +82,6 @@ export function longbin() {
       for (const x of [31, 47]) panel(x, 0.8, 2, 7, 0.05);
       panel(9.8, 7.35, 60.4, 1.14, 0);
       for (let j = 0; j < 14; j++) panel(34 + j * 0.88, 7.7, 0.49, 0.44, 0.7, 0.35);
-      // Engraved vertical nameplate on the west pier.
-      const glyphs = [
-        '02 62|30 23 06|22 34 56 65|53 35|40 51',
-        '10 50 51 11 10|12 52 14 53|03 63|24 44 45 25 24|35 16|45 66',
-        '02 22|10 16|12 04|12 23|31 53|51 33|40 43|23 63|34 24 55 36|44 25 66',
-      ];
-      glyphs.forEach((glyph, i) =>
-        glyph.split('|').forEach((path) => {
-          const pts = path
-            .split(' ')
-            .map((s) => p(4.35 + Number(s[0]) * 0.22, 21 - i * 2 - Number(s[1]) * 0.22));
-          strokes.push({ points: pts, width: 0.96, alpha: 1 });
-        }),
-      );
     }
   }
   elevation(true);

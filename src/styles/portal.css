@@ -603,8 +603,8 @@ dialog .heading,
     font-size: 20px;
     gap: 6px;
   }
-  .brand img {
-    width: 29px;
+  .brand picture {
+    display: none;
   }
   .prefs {
     gap: 13px;
@@ -783,9 +783,6 @@ dialog .heading,
 @media (max-width: 370px) {
   .popular {
     gap: 8px;
-  }
-  .brand img {
-    width: 24px;
   }
   .event small {
     font-size: 11px;

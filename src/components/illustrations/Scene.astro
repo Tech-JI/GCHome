@@ -16,6 +16,8 @@ const { en } = Astro.props;
 </div>
 <script>
   import { longbin } from './longbin';
+  import { nameplate } from './nameplate';
+  const letters = nameplate.map((path) => new Path2D(path));
   const canvas = document.querySelector('canvas')!;
   const buffer = document.createElement('canvas');
   const c = buffer.getContext('2d')!,
@@ -111,6 +113,20 @@ const { en } = Astro.props;
         c.stroke();
       }
       c.fillStyle = ink;
+      c.globalAlpha = 1;
+      letters.forEach((glyph, i) => {
+        c.save();
+        c.transform(
+          scale * ca * 1.75,
+          scale * sa * se * 1.75,
+          0,
+          -scale * ce * 1.75,
+          X(-35.8, 0),
+          Y(-35.8, 0, 19.6 - i * 2.2),
+        );
+        c.fill(glyph);
+        c.restore();
+      });
       leaves.forEach(([x, z, h], i) => {
         const s = ((i % 3) * 0.44 + 0.62) * (mobile ? 0.68 : 1);
         c.globalAlpha = 0.35 + (i % 6) / 10;
