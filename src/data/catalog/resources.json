@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "gc-home",
+    "title": {
+      "zh": "GC 官网",
+      "en": "GC website"
+    },
+    "description": {
+      "zh": "学院新闻、通知与介绍",
+      "en": "College news, notices and information"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/"
+  },
+  {
+    "id": "gc-students",
+    "title": {
+      "zh": "GC 在校生服务",
+      "en": "GC student services"
+    },
+    "description": {
+      "zh": "培养方案、学生手册与学院服务入口",
+      "en": "Programs, student handbook and college services"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": "2026-12-23",
+    "status": "active",
+    "url": "https://gc.sjtu.edu.cn/current-students/"
+  },
+  {
+    "id": "gc-calendar",
+    "title": {
+      "zh": "GC 学术日历",
+      "en": "GC academic calendar"
+    },
+    "description": {
+      "zh": "学期安排与学院重要日期",
+      "en": "Term dates and important college dates"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/cn/academic-calendar/"
+  },
+  {
+    "id": "gc-calendar-pdf",
+    "title": {
+      "zh": "2026–2027 院历",
+      "en": "2026–2027 GC calendar"
+    },
+    "description": {
+      "zh": "学院三学期与校级教学周对照表",
+      "en": "College and university teaching weeks side by side"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/wp-content/uploads/2026/12/ACADEMIC-CALENDAR-2026-2027.pdf",
+    "lastVerified": "2026-12-23",
+    "status": "active",
+    "url": "https://gc.sjtu.edu.cn/wp-content/uploads/2026/12/ACADEMIC-CALENDAR-2026-2027.pdf"
+  },
+  {
+    "id": "gc-events",
+    "title": {
+      "zh": "GC 活动报名",
+      "en": "GC events"
+    },
+    "description": {
+      "zh": "学院活动、讲座与报名",
+      "en": "College events, lectures and registration"
+    },
+    "category": "opportunities",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://events.gc.sjtu.edu.cn/"
+  },
+  {
+    "id": "gc-campus",
+    "title": {
+      "zh": "GC 校园服务",
+      "en": "GC campus service"
+    },
+    "description": {
+      "zh": "学院住宿、医保等公共信息",
+      "en": "College housing and health-insurance information"
+    },
+    "category": "campus",
+    "provider": "GC",
+    "accessType": "portal",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/current-students/",
+    "entryNote": {
+      "zh": "请从公共页面查找服务，直达链接待确认。",
+      "en": "Look for the service on the public page. A direct link is pending."
+    }
+  },
+  {
+    "id": "gc-advising",
+    "title": {
+      "zh": "学业咨询中心",
+      "en": "GC Advising Center"
+    },
+    "description": {
+      "zh": "学业规划与咨询支持",
+      "en": "Academic planning and advising"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/cn/campus-life/advising-support/advising-center/"
+  },
+  {
+    "id": "gc-career",
+    "title": {
+      "zh": "GC 生涯咨询",
+      "en": "GC career guidance"
+    },
+    "description": {
+      "zh": "实习、升学与职业咨询",
+      "en": "Internship, graduate study and career advising"
+    },
+    "category": "opportunities",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/campus-life/advising-support/career-guidance/"
+  },
+  {
+    "id": "gc-ipo",
+    "title": {
+      "zh": "GC 国际交流",
+      "en": "GC international programs"
+    },
+    "description": {
+      "zh": "交换、国际项目与办公室信息",
+      "en": "Exchange programs and international office information"
+    },
+    "category": "opportunities",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [
+      "Winter Program",
+      "GDP",
+      "Exchange",
+      "交换"
+    ],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/cn/about/organization-structure/administrative-offices/office-of-international-programs/"
+  },
+  {
+    "id": "gc-international-academics",
+    "title": {
+      "zh": "国际学生教学信息",
+      "en": "International academic information"
+    },
+    "description": {
+      "zh": "来院国际学生的教学信息",
+      "en": "Academic information for incoming international students"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/academics/ipo/study-at-gc/academic-information/"
+  },
+  {
+    "id": "gc-research",
+    "title": {
+      "zh": "GC 本科科研",
+      "en": "GC undergraduate research"
+    },
+    "description": {
+      "zh": "本科生科研项目与申请入口",
+      "en": "Undergraduate research programs and applications"
+    },
+    "category": "opportunities",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "none",
+    "keywords": [
+      "PRP",
+      "IPP",
+      "ENGR4900J"
+    ],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/academics/undergraduate-program/undergraduate_research/programs/"
+  },
+  {
+    "id": "gc-mydegree",
+    "title": {
+      "zh": "MyDegree",
+      "en": "MyDegree"
+    },
+    "description": {
+      "zh": "毕业要求与学分进度",
+      "en": "Degree requirements and credit progress"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "学分",
+      "毕业",
+      "degree"
+    ],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://degree.gc.sjtu.edu.cn/student/my_report"
+  },
+  {
+    "id": "gc-myminor",
+    "title": {
+      "zh": "MyMinor",
+      "en": "MyMinor"
+    },
+    "description": {
+      "zh": "辅修进度及申请",
+      "en": "Minor progress and applications"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/current-students/",
+    "entryNote": {
+      "zh": "通过 GC 在校生公共入口查找；业务直达地址与认证方式待登录核验。",
+      "en": "Find this service through GC Current Students. Direct URL and sign-in method await authenticated review."
+    }
+  },
+  {
+    "id": "gc-mygpa",
+    "title": {
+      "zh": "MyGPA",
+      "en": "MyGPA"
+    },
+    "description": {
+      "zh": "GPA 与排名证明",
+      "en": "GPA and ranking certificates"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://i.gc.sjtu.edu.cn/my-gpa-query"
+  },
+  {
+    "id": "gc-myapplication",
+    "title": {
+      "zh": "MyApplication",
+      "en": "MyApplication"
+    },
+    "description": {
+      "zh": "超学分、先修豁免、学分转换及 TA 申请",
+      "en": "Overload, prerequisite waiver, transfer credit and TA applications"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/current-students/",
+    "entryNote": {
+      "zh": "通过 GC 在校生公共入口查找；业务直达地址与认证方式待登录核验。",
+      "en": "Find this service through GC Current Students. Direct URL and sign-in method await authenticated review."
+    }
+  },
+  {
+    "id": "gc-registration",
+    "title": {
+      "zh": "GC 选课",
+      "en": "GC course registration"
+    },
+    "description": {
+      "zh": "学院课程注册",
+      "en": "GC course registration"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "jAccount",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://coursesel.gc.sjtu.edu.cn/"
+  },
+  {
+    "id": "gc-equivalence",
+    "title": {
+      "zh": "课程等效查询",
+      "en": "Course equivalence"
+    },
+    "description": {
+      "zh": "课程等效关系",
+      "en": "Course equivalence lookup"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://i.gc.sjtu.edu.cn/course-equivalence"
+  },
+  {
+    "id": "gc-canvas",
+    "title": {
+      "zh": "GC Canvas",
+      "en": "GC Canvas"
+    },
+    "description": {
+      "zh": "学院在线教学入口",
+      "en": "College learning platform"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "学在交大"
+    ],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://oc.sjtu.edu.cn/",
+    "entryNote": {
+      "zh": "匿名访问需认证，请登录后使用。",
+      "en": "Sign in to access course content."
+    }
+  },
+  {
+    "id": "gc-feishu",
+    "title": {
+      "zh": "GC 飞书",
+      "en": "GC Feishu"
+    },
+    "description": {
+      "zh": "教学与协作",
+      "en": "Teaching and collaboration"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/current-students/",
+    "entryNote": {
+      "zh": "通过 GC 在校生公共入口查找；业务直达地址与认证方式待登录核验。",
+      "en": "Find this service through GC Current Students. Direct URL and sign-in method await authenticated review."
+    }
+  },
+  {
+    "id": "gc-writing",
+    "title": {
+      "zh": "写作中心预约",
+      "en": "Writing Center booking"
+    },
+    "description": {
+      "zh": "写作咨询与预约",
+      "en": "Writing consultation booking"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/current-students/",
+    "entryNote": {
+      "zh": "通过 GC 在校生公共入口查找；业务直达地址与认证方式待登录核验。",
+      "en": "Find this service through GC Current Students. Direct URL and sign-in method await authenticated review."
+    }
+  },
+  {
+    "id": "gc-career-booking",
+    "title": {
+      "zh": "生涯咨询预约",
+      "en": "Career Center booking"
+    },
+    "description": {
+      "zh": "职业发展中心咨询预约",
+      "en": "Career development consultation booking"
+    },
+    "category": "services",
+    "provider": "GC",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [
+      "Career Development Center Booking"
+    ],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/current-students/",
+    "entryNote": {
+      "zh": "通过 GC 在校生公共入口查找；业务直达地址与认证方式待登录核验。",
+      "en": "Find this service through GC Current Students. Direct URL and sign-in method await authenticated review."
+    }
+  },
+  {
+    "id": "gc-lab",
+    "title": {
+      "zh": "实验室预约",
+      "en": "Lab booking"
+    },
+    "description": {
+      "zh": "学院实验室预约",
+      "en": "College laboratory booking"
+    },
+    "category": "services",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "jAccount",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://labbooking.gc.sjtu.edu.cn/"
+  },
+  {
+    "id": "gc-meeting-room",
+    "title": {
+      "zh": "会议室预约",
+      "en": "Meeting room booking"
+    },
+    "description": {
+      "zh": "学院会议室预约",
+      "en": "College meeting room booking"
+    },
+    "category": "services",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "jAccount",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://booking.gc.sjtu.edu.cn/"
+  },
+  {
+    "id": "gc-ask",
+    "title": {
+      "zh": "Ask GC",
+      "en": "Ask GC"
+    },
+    "description": {
+      "zh": "学院问答",
+      "en": "College questions and answers"
+    },
+    "category": "services",
+    "provider": "GC",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://gc.sjtu.edu.cn/current-students/",
+    "entryNote": {
+      "zh": "通过 GC 在校生公共入口查找；业务直达地址与认证方式待登录核验。",
+      "en": "Find this service through GC Current Students. Direct URL and sign-in method await authenticated review."
+    }
+  },
+  {
+    "id": "gc-contacts",
+    "title": {
+      "zh": "GC 通讯录",
+      "en": "GC contact list"
+    },
+    "description": {
+      "zh": "学院联系信息",
+      "en": "College contact directory"
+    },
+    "category": "services",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://i.gc.sjtu.edu.cn/contact"
+  },
+  {
+    "id": "sjtu-home",
+    "title": {
+      "zh": "交大官网",
+      "en": "SJTU website"
+    },
+    "description": {
+      "zh": "学校新闻与公告",
+      "en": "University news and announcements"
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://www.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-students",
+    "title": {
+      "zh": "交大学生入口",
+      "en": "SJTU student portal"
+    },
+    "description": {
+      "zh": "校级学生服务集合",
+      "en": "University student service directory"
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/xs/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://www.sjtu.edu.cn/xs/"
+  },
+  {
+    "id": "sjtu-jwc",
+    "title": {
+      "zh": "教务处",
+      "en": "Academic Affairs Office"
+    },
+    "description": {
+      "zh": "教学管理、校历与选课通知",
+      "en": "Academic administration, calendar and course notices"
+    },
+    "category": "academics",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://jwc.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://jwc.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-canvas",
+    "title": {
+      "zh": "Canvas",
+      "en": "SJTU Canvas"
+    },
+    "description": {
+      "zh": "课件、作业与课程通知",
+      "en": "Course materials, assignments and notices"
+    },
+    "category": "academics",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "Canvas",
+      "课件",
+      "作业",
+      "LMS",
+      "学在交大"
+    ],
+    "source": "https://oc.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://oc.sjtu.edu.cn/",
+    "entryNote": {
+      "zh": "匿名访问需认证，请登录后使用。",
+      "en": "Sign in to access course content."
+    }
+  },
+  {
+    "id": "sjtu-library",
+    "title": {
+      "zh": "交大图书馆",
+      "en": "SJTU Library"
+    },
+    "description": {
+      "zh": "图书、论文与电子数据库",
+      "en": "Books, papers and electronic databases"
+    },
+    "category": "academics",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "借阅",
+      "数据库",
+      "论文",
+      "上海交通大学图书馆"
+    ],
+    "source": "https://www.lib.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://www.lib.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-studyroom",
+    "title": {
+      "zh": "图书馆学习室",
+      "en": "Library study rooms"
+    },
+    "description": {
+      "zh": "小组学习与讨论空间预约",
+      "en": "Group study and discussion room booking"
+    },
+    "category": "academics",
+    "provider": "SJTU",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/xs/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://www.lib.sjtu.edu.cn/",
+    "entryNote": {
+      "zh": "请从公共页面查找服务，直达链接待确认。",
+      "en": "Look for the service on the public page. A direct link is pending."
+    }
+  },
+  {
+    "id": "sjtu-classrooms",
+    "title": {
+      "zh": "空闲教室",
+      "en": "Classroom information"
+    },
+    "description": {
+      "zh": "教学空间信息查询",
+      "en": "Teaching space availability"
+    },
+    "category": "academics",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://ids.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://ids.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-innovation",
+    "title": {
+      "zh": "学生创新中心",
+      "en": "Student Innovation Center"
+    },
+    "description": {
+      "zh": "创新实践、设备与 3D 打印",
+      "en": "Innovation, equipment and 3D printing"
+    },
+    "category": "opportunities",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://si.sjtu.edu.cn/home",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://si.sjtu.edu.cn/home"
+  },
+  {
+    "id": "sjtu-dekt",
+    "title": {
+      "zh": "第二课堂",
+      "en": "Extracurricular activities"
+    },
+    "description": {
+      "zh": "活动报名与参与认证",
+      "en": "Activities and participation records"
+    },
+    "category": "opportunities",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://dekt.sjtu.edu.cn/h5",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://dekt.sjtu.edu.cn/h5",
+    "entryNote": {
+      "zh": "公开网络访问未成功，可在校内网络重试。",
+      "en": "Unreachable during the public check. Try the campus network."
+    }
+  },
+  {
+    "id": "sjtu-lectures",
+    "title": {
+      "zh": "励志讲坛",
+      "en": "Inspiration lectures"
+    },
+    "description": {
+      "zh": "校园讲座信息",
+      "en": "Campus lecture information"
+    },
+    "category": "opportunities",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://lzjt.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://lzjt.sjtu.edu.cn/",
+    "entryNote": {
+      "zh": "公开网络访问未成功，可在校内网络重试。",
+      "en": "Unreachable during the public check. Try the campus network."
+    }
+  },
+  {
+    "id": "sjtu-vi",
+    "title": {
+      "zh": "视觉形象识别系统",
+      "en": "SJTU visual identity"
+    },
+    "description": {
+      "zh": "校徽、PPT 与信纸模板",
+      "en": "University logos, slides and stationery templates"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://vi.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://vi.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-admissions",
+    "title": {
+      "zh": "本科生招生网",
+      "en": "Undergraduate admissions"
+    },
+    "description": {
+      "zh": "本科招生与相关信息",
+      "en": "Undergraduate admission information"
+    },
+    "category": "academics",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://zsb.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://zsb.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-logistics",
+    "title": {
+      "zh": "后勤保障中心",
+      "en": "Campus logistics"
+    },
+    "description": {
+      "zh": "餐饮、商业与班车信息",
+      "en": "Dining, shops and shuttle information"
+    },
+    "category": "campus",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://houqin.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://houqin.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-housing",
+    "title": {
+      "zh": "交大家园",
+      "en": "SJTU student housing"
+    },
+    "description": {
+      "zh": "宿舍与生活园区信息",
+      "en": "Dormitories and residential community information"
+    },
+    "category": "campus",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://ourhome.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://ourhome.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-map",
+    "title": {
+      "zh": "校园地图",
+      "en": "Campus map"
+    },
+    "description": {
+      "zh": "查找教学楼、食堂与场馆",
+      "en": "Find classrooms, dining halls and facilities"
+    },
+    "category": "campus",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://map.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://map.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-feedback",
+    "title": {
+      "zh": "校园生活反馈",
+      "en": "Campus feedback"
+    },
+    "description": {
+      "zh": "后勤建议与校园生活反馈",
+      "en": "Suggestions and campus life feedback"
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://feedback.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://feedback.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-sports",
+    "title": {
+      "zh": "体育预约",
+      "en": "Sports booking"
+    },
+    "description": {
+      "zh": "体育场馆预约与相关服务",
+      "en": "Sports facilities and related services"
+    },
+    "category": "campus",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "体育",
+      "运动",
+      "场馆",
+      "sports",
+      "体育预约",
+      "智慧体育"
+    ],
+    "source": "https://sports.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://sports.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-aixinwu",
+    "title": {
+      "zh": "绿色爱心屋",
+      "en": "Green charity house"
+    },
+    "description": {
+      "zh": "捐赠、二手资源与公益",
+      "en": "Donations, reused goods and volunteering"
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://aixinwu.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://aixinwu.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-shuiyuan",
+    "title": {
+      "zh": "水源社区",
+      "en": "Shuiyuan community"
+    },
+    "description": {
+      "zh": "校内讨论与交流",
+      "en": "University discussion community"
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "jAccount",
+    "keywords": [],
+    "source": "https://shuiyuan.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://shuiyuan.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-my",
+    "title": {
+      "zh": "交我办",
+      "en": "My SJTU"
+    },
+    "description": {
+      "zh": "一门式校园办事大厅",
+      "en": "One-stop university service portal"
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "jAccount",
+    "keywords": [
+      "交我办",
+      "jiaowoban",
+      "办事大厅"
+    ],
+    "source": "https://my.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-net",
+    "title": {
+      "zh": "网络信息中心",
+      "en": "Network & IT Center"
+    },
+    "description": {
+      "zh": "账号、网络与信息化服务",
+      "en": "Accounts, network and IT services"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "网络报修",
+      "jAccount",
+      "账号"
+    ],
+    "source": "https://net.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://net.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-mail",
+    "title": {
+      "zh": "交大邮箱",
+      "en": "SJTU Mail"
+    },
+    "description": {
+      "zh": "学校电子邮件服务",
+      "en": "University email service"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "jAccount",
+    "keywords": [
+      "mail",
+      "email",
+      "邮箱"
+    ],
+    "source": "https://mail.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://mail.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-vpn",
+    "title": {
+      "zh": "交大 VPN",
+      "en": "SJTU VPN"
+    },
+    "description": {
+      "zh": "校外访问校内资源",
+      "en": "Access university resources off campus"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://sslvpn.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://sslvpn.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-vpn-docs",
+    "title": {
+      "zh": "VPN 使用说明",
+      "en": "VPN documentation"
+    },
+    "description": {
+      "zh": "官方配置与使用说明",
+      "en": "Official setup and usage instructions"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://net.sjtu.edu.cn/xxfw/VPN.htm",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://net.sjtu.edu.cn/xxfw/VPN.htm"
+  },
+  {
+    "id": "sjtu-pan",
+    "title": {
+      "zh": "交大云盘",
+      "en": "SJTU Pan"
+    },
+    "description": {
+      "zh": "使用 jAccount 登录，存储、同步和共享文件",
+      "en": "Sign in with jAccount to store, sync and share files"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "jAccount",
+    "keywords": [
+      "Pan",
+      "jBox",
+      "云盘",
+      "storage"
+    ],
+    "source": "https://net.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://pan.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-software",
+    "title": {
+      "zh": "正版软件",
+      "en": "Licensed software"
+    },
+    "description": {
+      "zh": "正版软件与授权申请",
+      "en": "Licensed software and activation"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "授权",
+      "正版",
+      "软件",
+      "license"
+    ],
+    "source": "https://software.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://software.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-nimo",
+    "title": {
+      "zh": "NIMO",
+      "en": "NIMO"
+    },
+    "description": {
+      "zh": "学生网络服务",
+      "en": "Student network services"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "http://nimo.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "http://nimo.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-compute",
+    "title": {
+      "zh": "交我算",
+      "en": "SJTU computing apps"
+    },
+    "description": {
+      "zh": "校级计算平台入口",
+      "en": "University computing application portal"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://apps.hpc.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://apps.hpc.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-hpc",
+    "title": {
+      "zh": "HPC 超算平台",
+      "en": "SJTU HPC"
+    },
+    "description": {
+      "zh": "高性能计算服务",
+      "en": "High-performance computing services"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://hpc.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://hpc.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-hpc-docs",
+    "title": {
+      "zh": "HPC 用户文档",
+      "en": "HPC documentation"
+    },
+    "description": {
+      "zh": "超算使用与申请说明",
+      "en": "HPC application and usage guides"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://docs.hpc.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://docs.hpc.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-hpc-chat",
+    "title": {
+      "zh": "交我算 AI 助手",
+      "en": "Computing AI assistant"
+    },
+    "description": {
+      "zh": "计算平台相关问答",
+      "en": "Questions about computing services"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://chat.hpc.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://chat.hpc.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-jcloud",
+    "title": {
+      "zh": "jCloud",
+      "en": "jCloud"
+    },
+    "description": {
+      "zh": "学校云计算服务",
+      "en": "University cloud computing services"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://jcloud.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://jcloud.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-meeting",
+    "title": {
+      "zh": "交大腾讯会议",
+      "en": "SJTU Tencent Meeting"
+    },
+    "description": {
+      "zh": "校内在线会议服务",
+      "en": "University online meeting service"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://meeting.sjtu.edu.cn/my-meeting",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://meeting.sjtu.edu.cn/my-meeting"
+  },
+  {
+    "id": "sjtu-card",
+    "title": {
+      "zh": "校园一卡通",
+      "en": "Campus card"
+    },
+    "description": {
+      "zh": "校园卡官方服务说明",
+      "en": "Official campus card service information"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://net.sjtu.edu.cn/xxfw/xyykt.htm",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://net.sjtu.edu.cn/xxfw/xyykt.htm"
+  },
+  {
+    "id": "sjtu-app",
+    "title": {
+      "zh": "交我办 App",
+      "en": "My SJTU app"
+    },
+    "description": {
+      "zh": "移动端综合服务与下载说明",
+      "en": "Mobile services and official download instructions"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://net.sjtu.edu.cn/wlfw/jwbApp.htm",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://net.sjtu.edu.cn/wlfw/jwbApp.htm"
+  },
+  {
+    "id": "sjtu-ai",
+    "title": {
+      "zh": "AI 应用平台",
+      "en": "SJTU AI platform"
+    },
+    "description": {
+      "zh": "从网络信息中心查找校内 AI 服务",
+      "en": "Find university AI services through the IT Center"
+    },
+    "category": "digital",
+    "provider": "SJTU",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://net.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://net.sjtu.edu.cn/",
+    "entryNote": {
+      "zh": "请从公共页面查找服务，直达链接待确认。",
+      "en": "Look for the service on the public page. A direct link is pending."
+    }
+  },
+  {
+    "id": "sjtu-finance",
+    "title": {
+      "zh": "财务信息门户",
+      "en": "Finance portal"
+    },
+    "description": {
+      "zh": "学费、住宿费与缴费查询",
+      "en": "Tuition, housing fees and payment records"
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://cwc.jdcw.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://cwc.jdcw.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-hospital",
+    "title": {
+      "zh": "校医院",
+      "en": "University hospital"
+    },
+    "description": {
+      "zh": "通过学生门户查询就诊信息",
+      "en": "Find hospital information through the student portal"
+    },
+    "category": "campus",
+    "provider": "SJTU",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/xs/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://www.sjtu.edu.cn/xs/",
+    "entryNote": {
+      "zh": "当前为学生门户公共入口，直达链接待核验。",
+      "en": "This opens the public student portal. Direct link awaits review."
+    }
+  },
+  {
+    "id": "sjtu-counseling",
+    "title": {
+      "zh": "心理咨询",
+      "en": "Counseling services"
+    },
+    "description": {
+      "zh": "通过学生门户查询心理支持与预约",
+      "en": "Find counseling information through the student portal"
+    },
+    "category": "campus",
+    "provider": "SJTU",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/xs/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://www.sjtu.edu.cn/xs/",
+    "entryNote": {
+      "zh": "当前为学生门户公共入口，直达链接待核验。",
+      "en": "This opens the public student portal. Direct link awaits review."
+    }
+  },
+  {
+    "id": "sjtu-history",
+    "title": {
+      "zh": "校史馆",
+      "en": "University history museum"
+    },
+    "description": {
+      "zh": "通过学生门户查询校史与文化活动",
+      "en": "Find university history and cultural activities"
+    },
+    "category": "campus",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/xs/",
+    "lastVerified": "2026-12-23",
+    "status": "active",
+    "url": "https://museum.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-career",
+    "title": {
+      "zh": "学生就业服务",
+      "en": "Student career services"
+    },
+    "description": {
+      "zh": "通过学生门户查询招聘与实习",
+      "en": "Find recruitment and internship services"
+    },
+    "category": "opportunities",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/xs/",
+    "lastVerified": "2026-12-23",
+    "status": "active",
+    "url": "https://www.job.sjtu.edu.cn/"
+  },
+  {
+    "id": "sjtu-aid",
+    "title": {
+      "zh": "学生资助服务",
+      "en": "Student financial aid"
+    },
+    "description": {
+      "zh": "通过学生门户查询奖助学金与勤工助学",
+      "en": "Find scholarships, aid and work-study services"
+    },
+    "category": "opportunities",
+    "provider": "SJTU",
+    "accessType": "portal",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://www.sjtu.edu.cn/xs/",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://www.sjtu.edu.cn/xs/",
+    "entryNote": {
+      "zh": "当前为学生门户公共入口，直达链接待核验。",
+      "en": "This opens the public student portal. Direct link awaits review."
+    }
+  },
+  {
+    "id": "jwb-repair",
+    "title": {
+      "zh": "宿舍报修",
+      "en": "Dormitory repair"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "宿舍服务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-electricity",
+    "title": {
+      "zh": "电费缴纳",
+      "en": "Electricity payment"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "宿舍服务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-housing-application",
+    "title": {
+      "zh": "住宿申请",
+      "en": "Housing application"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "宿舍服务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-air-water",
+    "title": {
+      "zh": "空调与热水",
+      "en": "Air conditioning & hot water"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "宿舍服务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-dorm-network",
+    "title": {
+      "zh": "宿舍网络",
+      "en": "Dormitory network"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "宿舍服务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-holiday-stay",
+    "title": {
+      "zh": "假期留宿",
+      "en": "Holiday residence"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "宿舍服务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-transport",
+    "title": {
+      "zh": "智慧交通",
+      "en": "Smart transportation"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "交通出行",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-shuttle-booking",
+    "title": {
+      "zh": "学生预约乘车",
+      "en": "Student shuttle booking"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "交通出行",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-shuttle",
+    "title": {
+      "zh": "校车时刻表",
+      "en": "Shuttle timetables"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "交通出行",
+      "交我办",
+      "My SJTU",
+      "jiaowoban",
+      "校园巴士",
+      "跨校区班车",
+      "校车",
+      "bus"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-visitor",
+    "title": {
+      "zh": "访客预约",
+      "en": "Visitor registration"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "校园管理",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-vehicle",
+    "title": {
+      "zh": "车辆入校",
+      "en": "Vehicle entry"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "校园管理",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-card-topup",
+    "title": {
+      "zh": "校园卡充值",
+      "en": "Campus card top-up"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "生活消费",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-card-records",
+    "title": {
+      "zh": "消费明细",
+      "en": "Campus card transactions"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "生活消费",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-card-loss",
+    "title": {
+      "zh": "校园卡挂失",
+      "en": "Report a lost campus card"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "生活消费",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-dining",
+    "title": {
+      "zh": "食堂信息",
+      "en": "Dining information"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "生活消费",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-parcels",
+    "title": {
+      "zh": "快递服务",
+      "en": "Parcel services"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "生活消费",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-lost-found",
+    "title": {
+      "zh": "失物招领",
+      "en": "Lost & found"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "生活消费",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-running",
+    "title": {
+      "zh": "校园跑",
+      "en": "Campus running"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "文体健康",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-insurance",
+    "title": {
+      "zh": "医保服务",
+      "en": "Health insurance"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "文体健康",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-records",
+    "title": {
+      "zh": "成绩与学业证明",
+      "en": "Grades & academic certificates"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "教务处",
+      "交我办",
+      "My SJTU",
+      "jiaowoban",
+      "学籍",
+      "证明"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-scholarships",
+    "title": {
+      "zh": "奖助学金申请",
+      "en": "Scholarship & aid applications"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "学生工作",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-fees",
+    "title": {
+      "zh": "学费与住宿费",
+      "en": "Tuition & housing fees"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "财务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-reimbursement",
+    "title": {
+      "zh": "报销",
+      "en": "Reimbursement"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "财务",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-research",
+    "title": {
+      "zh": "科研项目申请",
+      "en": "Research applications"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "科研",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "jwb-exchange",
+    "title": {
+      "zh": "海外交流申请",
+      "en": "Study abroad applications"
+    },
+    "description": {
+      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
+      "en": "Find this service in My SJTU; the app name and menu path await review."
+    },
+    "category": "services",
+    "provider": "SJTU",
+    "accessType": "app",
+    "authentication": "jAccount",
+    "keywords": [
+      "国际交流",
+      "交我办",
+      "My SJTU",
+      "jiaowoban"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "url": "https://my.sjtu.edu.cn/",
+    "appPath": null,
+    "entryNote": {
+      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
+      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
+    }
+  },
+  {
+    "id": "wechat-sjtu",
+    "title": {
+      "zh": "上海交通大学",
+      "en": "Shanghai Jiao Tong University"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "love_SJTU",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-student-affairs",
+    "title": {
+      "zh": "上海交通大学学生事务中心",
+      "en": "SJTU Student Affairs Center"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "xssw_SJTU",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-library",
+    "title": {
+      "zh": "上海交通大学图书馆",
+      "en": "SJTU Library"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "sjtulibrary",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-global",
+    "title": {
+      "zh": "全球交大",
+      "en": "Global SJTU"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "GLOBAL_SJTU",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-lectures",
+    "title": {
+      "zh": "上海交通大学励志讲坛",
+      "en": "SJTU Inspiration Lectures"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "sjtu_lzjt",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-volunteer",
+    "title": {
+      "zh": "交大源源",
+      "en": "SJTU volunteering"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "jiaodayuanyuan",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-work-study",
+    "title": {
+      "zh": "SJTU勤工助学部",
+      "en": "SJTU work-study"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "sjtuqgzxb",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-charity",
+    "title": {
+      "zh": "绿色爱心屋",
+      "en": "Green charity house"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "SJTU_aixinwu",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-art",
+    "title": {
+      "zh": "交大艺术中心",
+      "en": "SJTU Arts Center"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "iartcenter",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-housing",
+    "title": {
+      "zh": "交大家园",
+      "en": "SJTU student housing"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "sjtujy",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-safety",
+    "title": {
+      "zh": "平安交大",
+      "en": "SJTU campus safety"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "pinganjiaoda",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-it",
+    "title": {
+      "zh": "上海交通大学网络信息中心",
+      "en": "SJTU Network & IT Center"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "SJTUNIC",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-campus",
+    "title": {
+      "zh": "上海交通大学校园管理办公室",
+      "en": "SJTU Campus Management Office"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "SJTU",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "SJTUxyglb",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "wechat-gc-advising",
+    "title": {
+      "zh": "GC Advising Center",
+      "en": "GC Advising Center"
+    },
+    "description": {
+      "zh": "微信内搜索公众号；账号名称与身份待人工核验。",
+      "en": "Search in WeChat; account name and official identity await manual review."
+    },
+    "category": "community",
+    "provider": "GC",
+    "accessType": "wechat",
+    "authentication": "WeChat",
+    "keywords": [
+      "微信",
+      "公众号",
+      "WeChat"
+    ],
+    "source": "user-provided-planning-brief",
+    "lastVerified": null,
+    "status": "pending",
+    "wechatId": "JIAdvisingCenter",
+    "entryNote": {
+      "zh": "来源为项目基线清单。正式上线前核对认证主体与微信号，不生成未经核实的二维码。",
+      "en": "Imported from the planning brief. Confirm the account identity and handle before launch; no unverified QR code is supplied."
+    }
+  },
+  {
+    "id": "techji-guide",
+    "title": {
+      "zh": "GCSurvivalGuide",
+      "en": "GCSurvivalGuide"
+    },
+    "description": {
+      "zh": "经验、教程与校园生活指南",
+      "en": "Student knowledge, tutorials and campus guides"
+    },
+    "category": "community",
+    "provider": "TechJI",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [
+      "生存手册",
+      "GC Survival Handbook",
+      "新生指南"
+    ],
+    "source": "https://survive.gcers.org/",
+    "lastVerified": "2026-12-23",
+    "status": "active",
+    "url": "https://survive.gcers.org/"
+  },
+  {
+    "id": "techji-atlas",
+    "title": {
+      "zh": "Atlas",
+      "en": "Atlas"
+    },
+    "description": {
+      "zh": "课程评价与选课社区",
+      "en": "Course reviews and course selection community"
+    },
+    "category": "community",
+    "provider": "TechJI",
+    "accessType": "web",
+    "authentication": "unknown",
+    "keywords": [],
+    "source": "https://atlas.gcers.org/",
+    "lastVerified": "2026-12-23",
+    "status": "active",
+    "url": "https://atlas.gcers.org/"
+  },
+  {
+    "id": "gc-courses",
+    "title": {
+      "zh": "GC 课程目录",
+      "en": "GC course catalog"
+    },
+    "description": {
+      "zh": "查看课程介绍和课程编号",
+      "en": "Find course descriptions and codes"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "url": "https://gc.sjtu.edu.cn/academics/courses/",
+    "lastVerified": null,
+    "status": "pending",
+    "keywords": []
+  },
+  {
+    "id": "gc-handbook",
+    "title": {
+      "zh": "本科生手册",
+      "en": "Undergraduate handbook"
+    },
+    "description": {
+      "zh": "培养要求与学术规定",
+      "en": "Program requirements and academic policies"
+    },
+    "category": "academics",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "url": "https://gc.sjtu.edu.cn/academics/undergraduate-program/guides-resources/student-handbook/",
+    "lastVerified": null,
+    "status": "pending",
+    "keywords": []
+  },
+  {
+    "id": "sjtu-edu",
+    "title": {
+      "zh": "教学信息服务网",
+      "en": "Academic information system"
+    },
+    "description": {
+      "zh": "本科生选课与成绩查询",
+      "en": "Undergraduate registration and grades"
+    },
+    "category": "academics",
+    "provider": "SJTU",
+    "accessType": "web",
+    "authentication": "unknown",
+    "source": "https://i.sjtu.edu.cn/",
+    "url": "https://i.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "keywords": [
+      "教务系统",
+      "课表"
+    ]
+  },
+  {
+    "id": "gc-portal",
+    "title": {
+      "zh": "GC 业务大厅",
+      "en": "GC service portal"
+    },
+    "description": {
+      "zh": "查找学院内部业务系统",
+      "en": "Find internal college applications"
+    },
+    "category": "services",
+    "provider": "GC",
+    "accessType": "web",
+    "authentication": "unknown",
+    "source": "https://gc.sjtu.edu.cn/current-students/",
+    "url": "https://i.gc.sjtu.edu.cn/",
+    "lastVerified": null,
+    "status": "pending",
+    "keywords": []
+  }
+]

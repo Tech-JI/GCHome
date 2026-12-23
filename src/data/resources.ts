@@ -1,4 +1,25 @@
+import catalog from './catalog/resources.json';
 import type { Resource } from '../types/resource';
 
-// Add verified resources here when the navigation features are implemented.
-export const resources: readonly Resource[] = [];
+export const resources = (catalog as Resource[]).filter((r) => r.status !== 'archived');
+export const resource = (id: string) => resources.find((r) => r.id === id)!;
+export const defaults = [
+  'sjtu-canvas',
+  'sjtu-my',
+  'gc-mydegree',
+  'sjtu-mail',
+  'sjtu-library',
+  'gc-registration',
+  'sjtu-sports',
+  'sjtu-map',
+];
+export const benefits = [
+  'sjtu-pan',
+  'sjtu-software',
+  'sjtu-ai',
+  'sjtu-hpc',
+  'sjtu-compute',
+  'sjtu-meeting',
+  'sjtu-jcloud',
+  'sjtu-library',
+];
