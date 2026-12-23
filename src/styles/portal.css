@@ -39,8 +39,23 @@ header {
   letter-spacing: -1.45px;
   gap: 9px;
 }
+.brand img {
+  display: block;
+  width: 35px;
+  height: auto;
+}
+@media (min-width: 1000px) {
+  .brand picture {
+    padding-right: 15px;
+    border-right: 1px solid var(--edge);
+    margin-right: 6px;
+  }
+  .brand img {
+    width: 202px;
+  }
+}
 [data-theme='dark'] .brand img {
-  filter: hue-rotate(164deg) saturate(1.6) brightness(1.45);
+  filter: brightness(0) invert(1);
 }
 nav {
   gap: 36px;

@@ -23,7 +23,10 @@ const ext = { target: '_blank', rel: 'noopener noreferrer' };
 <header>
   <div class="wrap bar">
     <a class="brand" href="#home">
-      <img src="/gc.svg" width="35" height="35" alt="" />
+      <picture>
+        <source media="(min-width: 1000px)" srcset="/gc-logo.png" width="283" height="56" />
+        <img src="/favicon.png" width="48" height="48" alt="" />
+      </picture>
       GCHome
     </a>
     <nav>

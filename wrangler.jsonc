@@ -3,6 +3,7 @@
   "name": "gchome",
   "compatibility_date": "2026-12-22",
   "main": "services/dining.mjs",
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",

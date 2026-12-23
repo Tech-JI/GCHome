@@ -20,7 +20,7 @@ const text = translations[locale];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={text.description} />
     {noindex && <meta name="robots" content="noindex" />}
-    <link rel="icon" href="/gc.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
     <script is:inline>
       let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       try {
