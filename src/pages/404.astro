@@ -1,9 +1,11 @@
 ---
-import Home from '../components/Home.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { defaultLocale } from '../i18n';
 ---
 
 <BaseLayout locale={defaultLocale} title="404 | GCHome" noindex>
-  <Home />
+  <main style="padding:12vw">
+    <h1>404 / GCHome</h1>
+    <a href="/">返回首页</a> · <a href="/en/">Home</a>
+  </main>
 </BaseLayout>

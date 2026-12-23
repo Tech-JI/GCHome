@@ -1,0 +1,50 @@
+---
+const shapes: Record<string, string> = {
+  'sjtu-canvas': 'M28 7a21 21 0 1 1-.1 0',
+  'sjtu-my': 'M8 12h16v16H8zM32 12h16v16H32zM8 35h16v13H8zM32 35h16v13H32z',
+  'gc-mydegree': 'M3 21 28 9l25 12-25 12zM13 27v12q15 12 30 0V27M51 23v13',
+  'sjtu-mail': 'M7 12h42v32H7zM7 14l21 17 21-17M7 43l14-17m28 17L35 26',
+  'sjtu-library': 'M5 20 28 8l23 12zM7 45h42M5 50h46M12 25v15m8-15v15m8-15v15m8-15v15m8-15v15',
+  'gc-registration': 'M8 11h40v34H8zM8 21h40M17 6v10M39 6v10M19 32l6 6 12-12',
+  'sjtu-sports':
+    'M49 28a21 21 0 1 1-42 0 21 21 0 1 1 42 0ZM13 13l30 30M13 43l30-30M7 26q20 2 23 23M26 7q2 20 23 23',
+  'sjtu-map':
+    'M20 28 6 34v15l15-5 14 5 15-6V28l-13 5M28 38Q4 9 28 6q24 3 0 32ZM33 19a5 5 0 1 1-10 0 5 5 0 1 1 10 0',
+  'jwb-dining':
+    'M6 24h44a22 22 0 0 1-44 0ZM18 49h20M17 17c5-5-5-7 0-12M28 17c5-5-5-7 0-12M39 17c5-5-5-7 0-12',
+  academics: 'M28 16Q17 9 7 12v30q10-3 21 4 11-7 21-4V12q-10-3-21 4v30',
+  campus: 'M6 26 28 7l22 19m-38-4v24h11V32h10v14h11V22',
+  services: 'M10 11h36v38H10zM21 7h14v9H21zM18 27h20M18 36h13',
+  opportunities: 'M7 19 49 7 36 49 25 31zM25 31 49 7',
+  digital: 'M8 10h40v30H8zM28 40v8M18 48h20M17 20l6 5-6 5m12 0h8',
+  community: 'M7 10h42v29H26L14 48v-9H7zM17 21h21M17 29h12',
+};
+const fills: Record<string, string> = {
+  'gc-mydegree': 'M3 21 28 9l25 12-25 12z',
+  'sjtu-mail': 'M7 12h42L28 31z',
+  'sjtu-library': 'M5 20 28 8l23 12z',
+  'gc-registration': 'M8 11h40v10H8z',
+  'sjtu-map': 'M28 38Q4 9 28 6q24 3 0 32Z',
+  'jwb-dining': 'M6 24h44a22 22 0 0 1-44 0Z',
+  'sjtu-my': 'M8 12h16v16H8zM32 35h16v13H32z',
+  'sjtu-sports': 'M26 7q2 20 23 23A21 21 0 0 0 26 7M7 26q20 2 23 23A21 21 0 0 1 7 26',
+};
+---
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  {Object.entries(shapes).map(([id, path]) => (
+    <symbol id={'icon-' + id} viewBox="0 0 56 56">
+      <g stroke="currentColor" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        {fills[id] && <path d={fills[id]} fill="currentColor" opacity=".23" stroke="none" />}
+        <path d={path} />
+        {id === 'sjtu-canvas' &&
+          Array.from({ length: 8 }, (_, i) => (
+            <g transform={`rotate(${i * 45} 28 28)`} fill="currentColor" stroke="none">
+              <circle cx="28" cy="15.5" r="3.5" />
+              <circle cx="28" cy="22" r="1.5" />
+            </g>
+          ))}
+      </g>
+    </symbol>
+  ))}
+</svg>
