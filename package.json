@@ -7,7 +7,9 @@
   "engines": { "node": ">=22.23.1 <23", "pnpm": ">=11 <12" },
   "scripts": {
     "dev": "astro dev",
-    "check": "astro check",
+    "validate": "node --experimental-strip-types scripts/validate-resources.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check": "pnpm validate && astro check",
     "build": "astro build",
     "preview": "astro preview",
     "deploy": "pnpm check && pnpm build && wrangler deploy",
