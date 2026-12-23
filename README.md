@@ -1,8 +1,6 @@
 # GCHome
 
-A navigation website for students at Shanghai Jiao Tong University Global College.
-
-The initial site displays only **GCHome** in the center of the page. The shared layout, bilingual routes, styles, and resource types are ready for further development. All development discussions, code comments, and documentation use English; the website supports Chinese and English.
+GCHome is the bilingual campus portal for SJTU Global College students. It combines a service directory, on-device preferences, and the GC and SJTU calendars. TechJI's Guide and Atlas handle tutorials and course discussions.
 
 ## deps
 
@@ -10,7 +8,7 @@ The initial site displays only **GCHome** in the center of the page. The shared 
 
 link: [Astro](https://astro.build/)
 
-Astro builds pages from `.astro` components and outputs static HTML, CSS, and assets. GCHome uses static output, so the initial page needs no server-side application or browser JavaScript.
+Astro builds pages from `.astro` components and outputs static HTML, CSS, and assets. GCHome uses static output, with client-side search, an interactive drawing, and local preferences.
 
 **Astro turns the files in `src/` into a deployable website in `dist/`.**
 
@@ -57,48 +55,15 @@ Production URL: **not configured**. No public deployment or custom domain has be
    pnpm dev
    ```
 
-   Open the local URL shown in the terminal. Both language routes currently display the same `GCHome` heading, with the appropriate HTML language and page description.
+   Open the local URL shown in the terminal. Use `/` and `/en/` for the two languages. Press / to search or open a directory hash such as `/#digital`.
 
-3. Find the relevant file before making a change:
+3. Edit [resources.json](src/data/catalog/resources.json) using [Resource](src/types/resource.ts). IDs are stable across locales and updates. A portal opens a fallback page, an app entry describes a task in My SJTU, and a WeChat entry exposes an identifier. Use `pending` and null verification dates until someone reviews the destination. `user-provided-planning-brief` identifies requests without a public source. Archive outdated records and keep aliases on replacements. Only direct web links can appear in shortcuts.
 
-   ```text
-   .github/
-     CODEOWNERS                Review ownership
-     workflows/checks.yml      Type checks and production build
-   public/                     Files copied directly into the build
-   src/
-     components/Home.astro     Current centered heading; future homepage UI
-     config/site.ts            Shared site name and configuration
-     data/resources.ts         Empty, typed resource list
-     i18n/index.ts             Supported locales, metadata, and locale paths
-     layouts/BaseLayout.astro  Shared HTML document and metadata
-     pages/
-       index.astro             Chinese homepage: /
-       en/index.astro          English homepage: /en/
-       404.astro               Static fallback page
-     styles/
-       tokens.css              Shared colours, typography, and spacing
-       global.css              Site-wide base styles
-     types/resource.ts         Bilingual navigation resource interface
-   astro.config.mjs            Static build configuration
-   pnpm-workspace.yaml         Package settings and native build permissions
-   tsconfig.json               Strict TypeScript configuration
-   wrangler.jsonc              Cloudflare static asset configuration
-   ```
+4. Update [calendar.ts](src/data/calendar.ts) from both columns of the linked college PDF. Term boundaries use Mondays. Event end dates are exclusive. Check the first and last teaching week, recesses and the out-of-range state. Inspect both generated ICS files. Use a reachable host for external subscriptions.
 
-4. To add a page, create a file in `src/pages/`, wrap its content in `BaseLayout`, and provide its locale. For example, a future Chinese guide would use `src/pages/guide.astro`; its English counterpart would use `src/pages/en/guide.astro`. Put shared UI in `src/components/` rather than duplicating it across language routes.
+5. Edit the shared [homepage](src/components/Home.astro), [browser behavior](src/utils/portal.ts) and [styles](src/styles/portal.css). The [building](src/components/illustrations/longbin.ts) uses hand-drawn coordinates. The scene projects them onto a canvas, caches stationary geometry and pauses offscreen. The bundled Maple Mono NF CN unhinted v7.9 web fonts contain subsets of regular and bold. Regenerate them using FontTools with WOFF2 support when adding new glyphs. Keep the accompanying license.
 
-5. To add translated text, extend `src/i18n/index.ts`. To add future navigation data, extend `src/types/resource.ts` as needed and populate `src/data/resources.ts`. Resource titles and descriptions have both `zh` and `en` fields. Adding data does not render it automatically; the homepage UI and data validation are left for their respective contributors to implement.
-
-6. Check types, build the static site, and preview the production output:
-
-   ```sh
-   pnpm check
-   pnpm build
-   pnpm preview
-   ```
-
-   GitHub Actions runs the same type check and build on PRs and pushes to `main` once these changes have been approved and pushed. Build output is generated in `dist/` and should not be committed.
+6. Run `pnpm check` for data validation and Astro diagnostics. Then run `pnpm build` and `pnpm preview`. Test both languages at phone and desktop widths, saved links, keyboard search, color themes and reduced motion. To check availability separately, run `pnpm check:links` with curl installed. It follows public redirects and exits nonzero on HTTP errors or connection failures. Review login responses manually. It never updates the verification fields.
 
 7. Before a future deployment, validate the Cloudflare package without publishing:
 
@@ -110,4 +75,4 @@ Production URL: **not configured**. No public deployment or custom domain has be
 
    An authorised maintainer can also run `pnpm deploy` after Cloudflare authentication and explicit deployment approval. This command publishes the site; it is not part of normal local development or CI. Keep credentials out of source control.
 
-8. Work on a feature branch and submit changes through the team's review process. Keep commits, pushes, merges, deployments, and GitHub rule changes subject to the project owner's explicit approval. Navigation, search, favourites, resource verification, and the full visual design are left for subsequent contributors.
+8. Work on a feature branch and submit changes through the team's review process. Keep commits, pushes, merges, deployments, and GitHub rule changes subject to the project owner's explicit approval.
