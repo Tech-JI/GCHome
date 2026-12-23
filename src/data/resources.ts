@@ -11,7 +11,7 @@ export const defaults = [
   'sjtu-library',
   'gc-registration',
   'sjtu-sports',
-  'sjtu-map',
+  'jwb-dining',
 ];
 export const benefits = [
   'sjtu-pan',

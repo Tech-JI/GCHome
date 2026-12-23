@@ -15,7 +15,7 @@ export interface Resource {
   description: LocalizedText;
   category: Category;
   provider: 'GC' | 'SJTU' | 'TechJI';
-  accessType: 'web' | 'portal' | 'app' | 'wechat' | 'miniProgram';
+  accessType: 'web' | 'tool' | 'portal' | 'app' | 'wechat' | 'miniProgram';
   authentication: 'none' | 'unknown' | 'jAccount' | 'WeChat';
   keywords: string[];
   source: string;

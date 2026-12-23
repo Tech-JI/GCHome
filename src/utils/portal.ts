@@ -1,29 +1,15 @@
 import { benefits, defaults, resource, resources } from '../data/resources';
 import { categories, type Resource } from '../types/resource';
 import { events, termAt } from '../data/calendar';
+import { openDining } from './dining';
+import { actions, body, button, dialog, element, en, modal, t } from './ui';
 
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
 const root = document.documentElement;
-const en = root.lang === 'en',
-  lang = en ? 'en' : 'zh';
-const t = (zh: string, eng: string) => (en ? eng : zh);
-const query = $<HTMLInputElement>('#query'),
-  dialog = $<HTMLDialogElement>('dialog');
-const body = $('#body'),
-  actions = $('#actions'),
-  results = $('#results');
+const lang = en ? 'en' : 'zh';
+const query = $<HTMLInputElement>('#query');
+const results = $('#results');
 const template = $<HTMLTemplateElement>('#row');
-function element<K extends keyof HTMLElementTagNameMap>(tag: K, label = '', cls = '') {
-  const node = document.createElement(tag);
-  node.textContent = label;
-  node.className = cls;
-  return node;
-}
-function button(label: string, fn: () => void, cls = '') {
-  const b = element('button', label, cls);
-  b.onclick = fn;
-  return b;
-}
 function link(label: string, url: string) {
   const a = element('a', label);
   a.href = url;
@@ -47,20 +33,16 @@ function read(key: string, start: string[]): string[] {
   }
   return [...start];
 }
-let shortcuts = read('quick', defaults).slice(0, 8);
+function canPin(r: Resource) {
+  return r.accessType === 'tool' || (r.accessType === 'web' && !!r.url);
+}
+let shortcuts = read('quick', defaults).filter((id) => canPin(resource(id))).slice(0, 8);
 const saved = new Set(read('saved', []));
 $('#theme').onclick = () => {
   const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
   root.dataset.theme = theme;
   store('theme', theme);
 };
-function modal(title: string) {
-  $('#modal-title').textContent = title;
-  body.replaceChildren();
-  actions.replaceChildren();
-  dialog.showModal();
-  body.scrollTop = 0;
-}
 $('#close').onclick = () => dialog.close();
 dialog.onclick = (e) => {
   if (
@@ -79,10 +61,11 @@ function quick() {
   wrap.replaceChildren(
     ...shortcuts.map((id) => {
       const r = resource(id);
-      const a = link('', r.url!);
+      const item = r.accessType === 'tool' ? button('', openDining) : link('', r.url!);
+      if (r.accessType === 'tool') item.setAttribute('aria-haspopup', 'dialog');
       const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       const use = document.createElementNS(svg.namespaceURI, 'use');
-      use.setAttribute('href', '#icon-' + (defaults.includes(id) ? id : r.category));
+      use.setAttribute('href', '#icon-' + (document.getElementById('icon-' + id) ? id : r.category));
       svg.append(use);
       svg.setAttribute('aria-hidden', 'true');
       const labels: Record<string, string> = {
@@ -91,11 +74,12 @@ function quick() {
         'sjtu-mail': t('交大邮箱', 'Mail'),
         'gc-registration': t('GC 选课', innerWidth < 540 ? 'Enroll' : 'Registration'),
         'sjtu-map': t('校园地图', 'Map'),
+        'jwb-dining': t('食堂拥挤度', 'Dining'),
         'sjtu-sports': t('体育预约', 'Sports'),
       };
-      a.append(svg, element('span', labels[id] ?? r.title[lang]));
-      a.title = r.title[lang];
-      return a;
+      item.append(svg, element('span', labels[id] ?? r.title[lang]));
+      item.title = r.title[lang];
+      return item;
     }),
   );
 }
@@ -169,7 +153,7 @@ $('#edit').onclick = () => {
     );
     list.replaceChildren(
       ...search(field.value)
-        .filter((r) => r.accessType === 'web' && r.url && !ids.includes(r.id))
+        .filter((r) => !ids.includes(r.id) && canPin(r))
         .map((r) => {
           const b = button('+ ' + r.title[lang], () => {
             ids.push(r.id);
@@ -329,7 +313,9 @@ function row(r: Resource) {
     refresh();
     if (location.hash === '#saved' && !query.value) render();
   };
-  if (r.wechatId) {
+  if (r.accessType === 'tool') {
+    open.replaceWith(button(t('查看拥挤度', 'View crowds'), openDining));
+  } else if (r.wechatId) {
     desc.textContent += ' · ' + r.wechatId;
     open.replaceWith(
       button(t('复制微信号', 'Copy ID'), async () => {

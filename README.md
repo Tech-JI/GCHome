@@ -28,7 +28,7 @@ Use **Node.js 22.23.1** and **pnpm 11.22.0**. Their versions are recorded in `.n
 
 links: [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) / [Cloudflare Pages](https://pages.cloudflare.com/)
 
-Cloudflare serves Astro's generated `dist/` directory. `wrangler.jsonc` prepares the project for Workers Static Assets; the same build output can also be used with Pages. No Worker API, database, account system, or deployment credentials are included.
+Cloudflare serves Astro's generated `dist/` directory. The [dining Worker](services/dining.mjs) handles anonymous requests to `/api/dining/` for Minhang dining halls and their sections. Astro uses the same handler for development and preview. Static hosting alone requires a separate route for this API.
 
 **Build the site locally, then deploy its static output after deployment approval.**
 
@@ -57,7 +57,7 @@ Production URL: **not configured**. No public deployment or custom domain has be
 
    Open the local URL shown in the terminal. Use `/` and `/en/` for the two languages. Press / to search or open a directory hash such as `/#digital`.
 
-3. Edit [resources.json](src/data/catalog/resources.json) using [Resource](src/types/resource.ts). IDs are stable across locales and updates. A portal opens a fallback page, an app entry describes a task in My SJTU, and a WeChat entry exposes an identifier. Use `pending` and null verification dates until someone reviews the destination. `user-provided-planning-brief` identifies requests without a public source. Archive outdated records and keep aliases on replacements. Only direct web links can appear in shortcuts.
+3. Edit [resources.json](src/data/catalog/resources.json) using [Resource](src/types/resource.ts). IDs are stable across locales and updates. A portal opens a fallback page, an app entry describes a task in My SJTU, and a WeChat entry exposes an identifier. Use `pending` and null verification dates until someone reviews the destination. `user-provided-planning-brief` identifies requests without a public source. Archive outdated records and keep aliases on replacements. Shortcuts support direct web links and the built-in dining crowd levels dialog.
 
 4. Update [calendar.ts](src/data/calendar.ts) from both columns of the linked college PDF. Term boundaries use Mondays. Event end dates are exclusive. Check the first and last teaching week, recesses and the out-of-range state. Inspect both generated ICS files. Use a reachable host for external subscriptions.
 

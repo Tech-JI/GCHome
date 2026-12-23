@@ -1887,32 +1887,32 @@
   {
     "id": "jwb-dining",
     "title": {
-      "zh": "食堂信息",
-      "en": "Dining information"
+      "zh": "食堂拥挤度",
+      "en": "Dining crowd levels"
     },
     "description": {
-      "zh": "在交我办查找此业务；应用名称与菜单路径待核验。",
-      "en": "Find this service in My SJTU; the app name and menu path await review."
+      "zh": "查看闵行校区八个食堂及分区拥挤度",
+      "en": "Check crowd levels by hall and section at eight Minhang dining halls"
     },
     "category": "services",
     "provider": "SJTU",
-    "accessType": "app",
-    "authentication": "jAccount",
+    "accessType": "tool",
+    "authentication": "none",
     "keywords": [
       "生活消费",
       "交我办",
       "My SJTU",
-      "jiaowoban"
+      "jiaowoban",
+      "闵行食堂",
+      "食堂信息",
+      "canteen",
+      "crowd",
+      "哈乐",
+      "minhang"
     ],
-    "source": "user-provided-planning-brief",
-    "lastVerified": null,
-    "status": "pending",
-    "url": "https://my.sjtu.edu.cn/",
-    "appPath": null,
-    "entryNote": {
-      "zh": "打开交我办后搜索服务关键词。此条为需求索引，尚未确认存在同名应用。",
-      "en": "Open My SJTU and search the service keywords. This is a requested service, not a verified app listing."
-    }
+    "source": "https://campuslife.sjtu.edu.cn/api/jczs/main",
+    "lastVerified": "2026-12-23",
+    "status": "active"
   },
   {
     "id": "jwb-parcels",

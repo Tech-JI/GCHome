@@ -265,7 +265,7 @@ h2 svg,
   padding: 16px 6px;
   min-height: 130px;
 }
-#shortcuts a {
+#shortcuts > * {
   position: relative;
   text-align: center;
   display: grid;
@@ -277,7 +277,7 @@ h2 svg,
   border-radius: 9px;
   padding: 9px 4px;
 }
-#shortcuts a + a:before {
+#shortcuts > * + *::before {
   content: '';
   position: absolute;
   left: 0;
@@ -297,11 +297,11 @@ h2 svg,
   height: 39px;
   transition: transform 0.22s;
 }
-#shortcuts a:hover,
+#shortcuts > :hover,
 .categories a:hover {
   background: var(--soft);
 }
-#shortcuts a:hover svg {
+#shortcuts > :hover svg {
   transform: translateY(-4px) rotate(-5deg);
 }
 .dashboard {
@@ -572,7 +572,7 @@ dialog .heading,
     grid-template-columns: repeat(4, 1fr);
     row-gap: 12px;
   }
-  #shortcuts a:nth-child(5):before {
+  #shortcuts > :nth-child(5)::before {
     display: none;
   }
 }
@@ -671,7 +671,7 @@ dialog .heading,
     row-gap: 3px;
     padding: 9px 3px;
   }
-  #shortcuts a {
+  #shortcuts > * {
     font-size: 12px;
     gap: 5px;
     padding: 10px 1px;
@@ -756,7 +756,12 @@ dialog .heading,
     padding: 6px 9px;
     font-size: 13px;
   }
-  :lang(en) #shortcuts a {
+  :lang(en) #shortcuts > * {
+    font-size: 11px;
+  }
+}
+@media (max-width: 350px) {
+  #shortcuts > * {
     font-size: 11px;
   }
 }

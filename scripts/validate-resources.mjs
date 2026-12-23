@@ -15,13 +15,14 @@ for (const r of data) {
   for (const field of ['entryNote', 'appPath']) if (r[field] != null) check(bilingual(r[field]), field);
   check(categories.includes(r.category), 'category');
   check(['GC', 'SJTU', 'TechJI'].includes(r.provider), 'provider');
-  check(['web', 'portal', 'app', 'wechat', 'miniProgram'].includes(r.accessType), 'access');
+  check(['web', 'tool', 'portal', 'app', 'wechat', 'miniProgram'].includes(r.accessType), 'access');
   check(['none', 'unknown', 'jAccount', 'WeChat'].includes(r.authentication), 'authentication');
   check(Array.isArray(r.keywords) && r.keywords.every((s) => typeof s === 'string' && s.trim()), 'keywords');
   check(['active', 'archived', 'pending'].includes(r.status), 'status');
   check(day(r.lastVerified) || (r.lastVerified === null && r.status !== 'active'), 'verification date');
   check(r.source && !(r.status === 'active' && r.source === 'user-provided-planning-brief'), 'source');
   if (['wechat', 'miniProgram'].includes(r.accessType)) check(r.wechatId, 'WeChat identifier');
+  else if (r.accessType === 'tool') check(r.id === 'jwb-dining' && !r.url && r.authentication === 'none', 'dining tool');
   else check(!!r.url, 'URL');
   if (r.accessType === 'app') check(r.appPath || (r.status === 'pending' && r.entryNote), 'app path');
   for (const url of [

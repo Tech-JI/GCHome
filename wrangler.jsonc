@@ -2,5 +2,11 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "gchome",
   "compatibility_date": "2026-12-22",
-  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+  "main": "services/dining.mjs",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/dining/*"],
+    "not_found_handling": "404-page"
+  }
 }
