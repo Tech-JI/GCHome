@@ -1,26 +1,205 @@
 ---
-import { site } from '../config/site';
+import Icon from './icons/Icon.astro';
+import Quick from './icons/Quick.astro';
+import Scene from './illustrations/Scene.astro';
+import { categories } from '../types/resource';
+import { resource } from '../data/resources';
+import type { Locale } from '../i18n';
+import '../styles/portal.css';
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const en = locale === 'en';
+const t = (zh: string, eng: string) => (en ? eng : zh);
+const names = en
+  ? ['Academics', 'Campus life', 'Services', 'Opportunities', 'Digital', 'Community']
+  : ['学习教学', '校园生活', '校园事务', '发展机会', '数字资源', '学生社区'];
+const ext = { target: '_blank', rel: 'noopener noreferrer' };
 ---
 
-<main class="home">
-  <h1>{site.name}</h1>
+<Quick />
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home">
+      <img src="/gc.svg" width="35" height="35" alt="" />
+      GCHome
+    </a>
+    <nav>
+      <a href="#home">{t('首页', 'Home')}</a>
+      <a href="#all">{t('资源目录', 'Directory')}</a>
+      <a href="#saved">
+        <Icon name="star" size={16} />
+        {t('我的收藏', 'Saved')}
+      </a>
+    </nav>
+    <div class="prefs">
+      <a id="locale" href={en ? '/' : '/en/'}>
+        <Icon name="globe" size={17} />
+        {en ? '中文' : 'EN'}
+      </a>
+      <button id="theme" aria-label={t('切换亮暗模式', 'Toggle color theme')}>
+        <Icon name="moon" size={20} />
+        <Icon name="sun" size={20} />
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="intro">
+    <div class="wrap hero">
+      <div class="welcome">
+        <div class="date">
+          <Icon name="sun" size={19} />
+          <time id="date"></time>
+        </div>
+        <h1>
+          <span id="greeting">{t('你好，同学', 'Hello')}</span><b>.</b>
+        </h1>
+        <form id="search" role="search">
+          <Icon name="search" size={22} />
+          <input
+            type="search"
+            id="query"
+            autocomplete="off"
+            aria-label={t('全站搜索', 'Search resources')}
+            placeholder={t('搜索服务、课程、校园资源…', 'Search services, courses, resources…')}
+          />
+          <kbd>/</kbd>
+          <button class="primary" aria-label={t('搜索', 'Search')}>
+            <Icon name="arrow" size={22} />
+          </button>
+        </form>
+        <div class="popular">
+          {t('常用搜索', 'Popular')}
+          {[t('空闲教室', 'Classrooms'), t('校车', 'Shuttle'), 'VPN', t('云盘', 'Pan')].map((s) => (
+            <button data-query={s}>{s}</button>
+          ))}
+        </div>
+      </div>
+      <Scene en={en} />
+    </div>
+  </div>
+  <div class="wrap content">
+    <section id="quick">
+      <div class="heading">
+        <h2>
+          <Icon name="bolt" size={21} />
+          {t('快捷入口', 'Quick access')}
+        </h2>
+        <button id="edit">
+          <Icon name="edit" size={15} />
+          {t('自定义', 'Customize')}
+        </button>
+      </div>
+      <div id="shortcuts"></div>
+    </section>
+    <div class="dashboard">
+      <section>
+        <div class="heading">
+          <h2>
+            <Icon name="calendar" size={21} />
+            {t('双教学周', 'Teaching weeks')}
+          </h2>
+          <button id="calendar">
+            {t('查看校历', 'Calendar')}
+            <Icon name="arrow" size={16} />
+          </button>
+        </div>
+        <div id="weeks"></div>
+      </section>
+      <section>
+        <div class="heading">
+          <h2>
+            <Icon name="clock" size={21} />
+            {t('近期事项', 'Upcoming')}
+          </h2>
+          <button id="schedule">
+            {t('全部日程', 'All dates')}
+            <Icon name="arrow" size={16} />
+          </button>
+        </div>
+        <div id="upcoming"></div>
+      </section>
+    </div>
+    <section class="explore">
+      <div class="heading">
+        <h2>
+          <Icon name="grid" size={20} />
+          {t('探索资源', 'Explore')}
+        </h2>
+        <a href="#all">
+          {t('全部资源', 'All resources')}
+          <Icon name="arrow" size={16} />
+        </a>
+      </div>
+      <div class="categories">
+        {categories.map((cat, i) => (
+          <a href={'#' + cat}>
+            <svg width="26" height="26" aria-hidden="true">
+              <use href={'#icon-' + cat} />
+            </svg>
+            {names[i]}
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+  <section id="directory" class="wrap" hidden>
+    <div class="heading">
+      <h2 id="dirTitle"></h2>
+      <a href="#home">
+        {t('返回首页', 'Home')}
+        <Icon name="close" />
+      </a>
+    </div>
+    <div class="filters">
+      {['all', ...categories, 'saved'].map((id, i) => (
+        <a href={'#' + id}>{[t('全部', 'All'), ...names, t('收藏', 'Saved')][i]}</a>
+      ))}
+    </div>
+    <div id="subfilters"></div>
+    <div id="results"></div>
+  </section>
 </main>
-
-<style>
-  .home {
-    display: grid;
-    min-block-size: 100vh;
-    min-block-size: 100svh;
-    padding: var(--page-padding);
-    place-items: center;
-  }
-
-  h1 {
-    margin: 0;
-    font-size: clamp(2.5rem, 7vw, 4rem);
-    font-weight: 600;
-    letter-spacing: -0.045em;
-    line-height: 1.1;
-    text-align: center;
-  }
-</style>
+<footer>
+  <div class="wrap">
+    {['techji-guide', 'techji-atlas'].map((id) => (
+      <a {...ext} href={resource(id).url}>
+        {resource(id).title[locale]}
+        <Icon name="external" size={14} />
+      </a>
+    ))}
+    <span>
+      Powered by <strong>TechJI</strong>
+    </span>
+  </div>
+</footer>
+<dialog aria-labelledby="modal-title">
+  <div class="heading">
+    <h2 id="modal-title"></h2>
+    <button id="close" aria-label={t('关闭', 'Close')}>
+      <Icon name="close" size={22} />
+    </button>
+  </div>
+  <div id="body"></div>
+  <div id="actions"></div>
+</dialog>
+<template id="row">
+  <article>
+    <div>
+      <strong></strong>
+      <small></small>
+    </div>
+    <button class="save">
+      <Icon name="star" />
+    </button>
+    <a class="open" {...ext}>
+      <span></span>
+      <Icon name="external" size={15} />
+    </a>
+  </article>
+</template>
+<script>
+  import '../utils/portal';
+</script>
